@@ -1,0 +1,55 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #fafafa;
+  color: #212121;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #3f51b5;
+  color: white;
+  padding: 16px;
+  text-align: center;
+  font-size: 1.2em;
+}
+
+.upload-box {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #43a047;
+}
+
+#quizContainer {
+  background: white;
+  border-radius: 12px;
+  margin: 20px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.quiz-item {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Offline Quiz Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h2>📚 Offline Quiz Generator</h2>
+  </header>
+
+  <main>
+    <div class="upload-box">
+      <label>Choose a PDF:</label>
+      <button id="selectBtn">Select PDF (native dialog)</button>
+      <span id="selectedFile" style="margin-left:10px;color:#444">No file selected</span>
+      <br><br>
+      <label>Or pick via file input (some shells expose path):</label>
+      <input type="file" id="file" accept=".pdf" />
+      <br><br>
+      <button id="generateBtn">Generate Quiz</button>
+      <div id="status"></div>
+    </div>
+
+    <section id="quizContainer">
+      <h3>Generated Quiz</h3>
+      <div id="output"></div>
+    </section>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

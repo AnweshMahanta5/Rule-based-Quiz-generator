@@ -1,0 +1,17 @@
+{
+  "name": "offline-quiz-generator",
+  "version": "1.0.0",
+  "description": "Offline PDF Quiz Generator (Electron + Android UI)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "compromise": "^13.11.3",
+    "natural": "^6.5.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "electron": "^32.0.0"
+  }
+}
