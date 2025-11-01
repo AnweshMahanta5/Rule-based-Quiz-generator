@@ -1,0 +1,121 @@
+# =========================
+# Node.js / Electron Project
+# =========================
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# Build directories
+dist/
+build/
+out/
+release/
+cache/
+temp/
+tmp/
+
+# Electron specific
+*.asar
+*.asar.unpacked/
+
+# =========================
+# Models / AI Assets
+# =========================
+
+# Local models (quantized T5, ONNX, etc.)
+models/
+*.onnx
+*.bin
+*.pt
+*.tflite
+*.safetensors
+*.gguf
+*.ggml
+
+# Hugging Face cache or Transformers.js cache
+~/.cache/huggingface/
+~/.cache/transformers/
+.cache/
+transformers_cache/
+
+# =========================
+# Environment / Config Files
+# =========================
+
+.env
+.env.local
+.env.*.local
+
+# API keys or private configs
+config.json
+secret.json
+
+# =========================
+# Logs / Reports
+# =========================
+
+*.log
+*.csv
+*.pid
+*.seed
+*.pid.lock
+
+# =========================
+# OS / IDE / Editor Files
+# =========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Testing / Coverage
+# =========================
+
+coverage/
+.nyc_output/
+
+# =========================
+# Archives / Temporary
+# =========================
+
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# =========================
+# Optional Local Resources
+# =========================
+
+# PDFs or test lesson content
+uploads/
+pdfs/
+test_pdfs/
+user_data/
+
+# Screenshots / images
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.gif
